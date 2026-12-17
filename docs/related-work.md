@@ -169,6 +169,20 @@ The abstract reports that interesting but irrelevant information ("seductive det
 
 Eye-tracking and self-paced reading tested sentences such as *The senator regretted the decision had been made public*, where the noun after the verb could be read as its object. The abstract reports that the verb's usual pattern (whether it usually takes an object or a clause) and the plausibility of the noun as an object both affect reading quickly, and that they interact. It replicates Trueswell, Tanenhaus, and Kello (1993). In other words, a missing `that` costs the most after verbs that usually take a direct object, and when the next noun would make a sensible object. *Human reading experiment, read at abstract level only.*
 
+### F. Processing cost of negation
+
+**Clark and Chase (1972).** *On the Process of Comparing Sentences Against Pictures.* Cognitive Psychology 3, 472–517. <https://web.stanford.edu/~clark/1970s/Clark,%20H.H.%20_%20Chase,%20W.G.%20_Comparing%20sentences%20against%20pictures_%201972.pdf>. Abstract and Experiment I results read.
+
+People judged whether sentences such as *Star isn't above plus* were true of a picture. In Experiment I, negative sentences took about 685 ms longer to verify than positive ones (Table 2). The task is sentence verification against a picture, so it shows that negation has a cost but not how large the cost is in running text. *Human experiment, out of context.*
+
+**Kaup and Lüdtke (2006).** *Context Effects when Reading Negative and Affirmative Sentences.* Proceedings of CogSci 2006. <https://escholarship.org/uc/item/3cz073k1>. Abstract and results read.
+
+Participants read short narratives that ended with an affirmative or a negative sentence, such as *The water was (not) warm*. Negative sentences took longer to read than affirmative ones only when the earlier text had not raised the negated idea. When the text had mentioned it (Experiment 1) or implied it (Experiment 2), negative and affirmative sentences took the same time. *Human reading experiment.*
+
+**Kaup, Yaxley, Madden, Zwaan, and Lüdtke (2007).** *Experiential simulations of negated text information.* Quarterly Journal of Experimental Psychology 60(7). <https://doi.org/10.1080/17470210600823512>. Abstract read.
+
+After reading a sentence such as *There was no eagle in the sky*, participants recognized a picture of the negated situation faster. The abstract concludes that readers first represent the situation that the sentence denies. *Human experiment, read at abstract level only.*
+
 ### Papers found but not used
 
 - A small eye-tracking study (13 participants) on AI-generated and human-authored text in ACM ETRA 2025 (<https://dl.acm.org/doi/10.1145/3715669.3726846>) was found but not read, and it is too small to support a rule.
@@ -290,6 +304,13 @@ Each rule lists an example, the evidence, and the strength of that evidence.
 - **Evidence:** None of the sources read here tests this ordering.
 - **Strength:** Expert guidance.
 
+### Rule 14. Drop denials that answer an idea the reader never had
+
+- **Before:** "The fix is small: one config line, not a rewrite."
+- **After:** "The fix is one config line."
+- **Evidence:** Kaup and Lüdtke (2006): a negative sentence costs reading time only when the context has not already raised the denied idea. Kaup et al. (2007): readers represent the denied situation first. Clark and Chase (1972): negation slows sentence verification. The rhetorical forms themselves ("X, not Y", "It is not X. It is Y.", ", and nothing else") are documented as model habits by practitioner lists such as Wikipedia's *Signs of AI writing* (section "Negative parallelisms"), not by a reading study of model text.
+- **Strength:** Human reading experiments for the cost of negation and for the context exception; practitioner observation for how often models produce these forms.
+
 ### Comparing these rules with the current SKILL.md
 
 **Rules that SKILL.md already has.**
@@ -326,10 +347,13 @@ Each rule lists an example, the evidence, and the strength of that evidence.
 
 - Agrawal, S., and Carpuat, M. (2024). Do Text Simplification Systems Preserve Meaning? A Human Evaluation via Reading Comprehension. *TACL* 12. <https://aclanthology.org/2024.tacl-1.24>
 - Cekini, K., Biondi, E., Boldrini, C., Passarella, A., and Conti, M. (2026). The Cognitive Cost of LLM Writing: A Reading-Time Comparison with Human Text. arXiv:2610.23715. <https://arxiv.org/abs/2610.23715>
+- Clark, H. H., and Chase, W. G. (1972). On the Process of Comparing Sentences Against Pictures. *Cognitive Psychology* 3, 472–517.
 - Clark, T. H., Martin, M. B., and Mahowald, K. (2026). Why is AI-generated language so hard to understand? arXiv:2610.29162. <https://arxiv.org/abs/2610.29162>
 - Friedman, N., et al. (2026). Not Too Short, Not Too Long: How LLM Response Length Shapes People's Critical Thinking in Error Detection. arXiv:2603.06878. <https://arxiv.org/abs/2603.06878>
 - Garnsey, S. M., Pearlmutter, N. J., Myers, E., and Lotocky, M. A. (1997). The Contributions of Verb Bias and Plausibility to the Comprehension of Temporarily Ambiguous Sentences. *Journal of Memory and Language* 37(1). <https://doi.org/10.1006/jmla.1997.2512> (abstract only)
 - Guo, Y., et al. (2025). Are LLM-generated plain language summaries truly understandable? A large-scale crowdsourced evaluation. arXiv:2505.10409. <https://arxiv.org/abs/2505.10409>
+- Kaup, B., and Lüdtke, J. (2006). Context Effects when Reading Negative and Affirmative Sentences. *Proceedings of the Annual Meeting of the Cognitive Science Society* 28. <https://escholarship.org/uc/item/3cz073k1>
+- Kaup, B., Yaxley, R. H., Madden, C. J., Zwaan, R. A., and Lüdtke, J. (2007). Experiential simulations of negated text information. *Quarterly Journal of Experimental Psychology* 60(7). <https://doi.org/10.1080/17470210600823512> (abstract only)
 - Li, Y., and Xu, Y. (2026). Uniform Information Density-Based Preference Optimization. arXiv:2610.14578. <https://arxiv.org/abs/2610.14578>
 - Martínez, E., Mollica, F., and Gibson, E. (2022). Poor writing, not specialized concepts, drives processing difficulty in legal language. *Cognition* 224, 105070. <https://doi.org/10.1016/j.cognition.2022.105070>
 - McNamara, D. S., Kintsch, E., Songer, N. B., and Kintsch, W. (1996). Are Good Texts Always Better? *Cognition and Instruction* 14(1). <https://doi.org/10.1207/s1532690xci1401_1> (abstract and excerpts only)
