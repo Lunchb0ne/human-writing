@@ -1,6 +1,6 @@
 # human-writing
 
-This is an agent skill for writing and editing prose. It helps the agent write text that people can read cleanly on a single pass.
+This is an agent skill for writing and editing prose. It helps the agent write text that people can follow on a single pass.
 
 The skill is based on Clark, Martin, and Mahowald (2026), [*Why is AI-generated language so hard to understand?*](https://arxiv.org/abs/2610.29162) (`arXiv:2610.29162`). The paper shows that models compress their sentences after post-training on code, math, and tasks with verifiable rewards. They drop small words, stack nouns, and give objects human verbs. This skill undoes those habits. [`docs/related-work.md`](./docs/related-work.md) reviews related reading studies and the evidence behind each rule.
 

@@ -49,25 +49,32 @@ Your job is to spend those few words back where a reader would otherwise stumble
    - Before: "Deployment of the fix occurred on Monday, causing a restart."
    - After: "We deployed the fix on Monday, and the deploy caused a restart."
 
-6. **Rare words and coined compressions.** Use the common word when it means the same thing: "remediated" → "fixed", "ameliorate" → "reduce", "utilize" → "use". Rewrite nouns used as verbs (`calendar'd`, `footnote it`), noun/verb look-alikes side by side (`` `block.js` blocks ``), and invented compounds (`reader-patience budget`). Use the ordinary phrase: "scheduled", "add a footnote". Keep technical terms that readers would search for by name, such as "idempotent" or "write-ahead log".
+6. **Rare words and coined compressions.** Use the common word when it means the same thing: "remediated" → "fixed", "ameliorate" → "reduce", "utilize" → "use". Rewrite nouns used as verbs (`calendar'd`, `footnote it`), noun/verb look-alikes side by side (`` `block.js` blocks ``), and invented compounds (`reader-patience budget`). Use the ordinary phrase: "scheduled", "add a footnote". Rewrite engineering words used as metaphors for ideas, such as "load-bearing", "blast radius", "failure mode", "surface" as a verb, or a value that "lives in" or "sits in" something: "That check is load-bearing" → "That check is essential." Keep technical terms that readers would search for by name, such as "idempotent" or "write-ahead log".
 
 7. **Telegraphic fragments.** Turn note-style fragments into sentences with a subject and a verb.
    - Before: "New setting `lineHeight` (1.2 to 1.8)."
    - After: "We added a `lineHeight` setting, which ranges from 1.2 to 1.8."
 
-8. **Denials that nobody needed.** A negation costs the reader time unless they already had the denied idea in mind. Model text adds denials for rhythm: "X, not Y", "not X but Y", "Y rather than X", "It is not X. It is Y.", "no X, no Y", and closing clauses such as ", and nothing else" or ", and no one has to". State what is true. Keep a negation only when it states a real limit or caveat, or when it corrects an idea that the reader probably holds because the text or the situation raised it.
+8. **Denials that nobody needed.** A negation costs the reader time unless they already had the denied idea in mind. Model text adds denials for rhythm: "X, not Y", "not X but Y", "not by X but by Y", "Y rather than X", "It is not X. It is Y.", "no X, no Y", "Everyone wants X, nobody does Y", a negative subject such as "Nothing ships that …" or "No team owns …", and closing clauses such as ", and nothing else" or ", and no one has to". State what is true. Keep a negation only when it states a real limit or caveat, or when it corrects an idea that the reader probably holds because the text or the situation raised it.
    - Before: "The flag only affects new connections, and nothing changes for open ones." → After: "The flag only affects new connections."
    - Before: "The fix is small: one config line, not a rewrite." → After: "The fix is one config line."
    - Keep: "This does not delete the backup." Readers who just ran a cleanup command will ask exactly that.
 
-9. **Paragraphs that carry too much.** A reader can hold one topic at a time. Give each paragraph one job, such as what happened, why, what we did, or what we need from you, and start it with a sentence that names that job. When the text asks the reader to do two or more things, put each request on its own line or in a short numbered list with its owner and date. Put a condition or goal before the action that depends on it: "To skip this check, set `strict: false`."
+9. **Sentences that announce, grade, or echo instead of stating.** Each of these makes the reader process a sentence that adds no fact. State the fact, or delete the sentence if it has none.
+   - Grading the writer's own words: "honest", "clean", "genuinely", "worth noting", "earns its place", "does a lot of work".
+   - Announcing the point before making it: "Here's the thing:", "The punchline is", "the part most people miss".
+   - Closing by restating or crowning the point: "That's the whole trick.", "Consistency is the real test.", a trailing ", which means …" that says the sentence again, or a final clause that grades the fact it just stated.
+   - Short punch lines between longer sentences: "Not anymore.", "The agent did.", "One owner, one queue, one deadline."
+   - Before: "Retries now back off exponentially. That's the whole fix, and it's a clean one." → After: "Retries now back off exponentially."
+
+10. **Paragraphs that carry too much.** A reader can hold one topic at a time. Give each paragraph one job, such as what happened, why, what we did, or what we need from you, and start it with a sentence that names that job. When the text asks the reader to do two or more things, put each request on its own line or in a short numbered list with its owner and date. Put a condition or goal before the action that depends on it: "To skip this check, set `strict: false`."
 
 ## Guardrails
 
 - **Keep every fact that the reader needs.** Preserve each identifier, path, flag, command, number, URL, and caveat exactly. Deleting content that readers need does far more harm than any wording fix can repair. Shortening a text without removing content does not make it easier to read. If a detail serves no purpose for this reader, you may move it after the main point, but delete it only when the user asks for a shorter text, and then say what you cut. When you are unsure whether a detail matters, keep it.
 - **Keep every relationship.** When you unpack a phrase or split a sentence, keep who does what to what. Do not add a cause (`because`) the source did not state, turn a purpose (`to prevent`) into a promise (`prevents`), drop an actor, or attach a detail to the wrong noun.
-- **Spend words only where the reader gains something.** Good additions are a restored cue word, a missing subject or verb, a paragraph break, a list for parallel items, a short definition of a term the reader may not know, or a link that the source implies but does not show, such as "3,600 connections (90 pods × 40)". Bad additions are summaries, throat-clearing transitions, restated points, and new claims. The length can go up or down; judge the edit by how easily the result reads.
-- **Leave clear sentences alone.** If a sentence already reads cleanly on one pass, keep it. Do not break good prose into short, choppy sentences, and do not swap a familiar word for a longer one. Do not turn passive sentences into active ones by default: "The flag is read at startup" is fine when the reader does not need to know who reads it.
+- **Spend words only where the reader gains something.** Good additions are a restored cue word, a missing subject or verb, a paragraph break, a list for parallel items, a short definition of a term the reader may not know, or a link that the source implies but does not show, such as "3,600 connections (90 pods × 40)". Bad additions are summaries, throat-clearing transitions, restated points, pairs or triples of near-synonyms that only fill out a rhythm, and new claims. The length can go up or down; judge the edit by how easily the result reads.
+- **Leave clear sentences alone.** If a reader can already follow a sentence on one pass, keep it. Do not break good prose into short, choppy sentences, and do not swap a familiar word for a longer one. Do not turn passive sentences into active ones by default: "The flag is read at startup" is fine when the reader does not need to know who reads it.
 
 ## Workflow
 
@@ -81,6 +88,7 @@ Your job is to spend those few words back where a reader would otherwise stumble
    - a word such as "it", "they", or "the others" that could point to two things; name the thing instead
    - a paragraph that changes topic halfway; split it where the topic changes
    - a contrast or a closing negative clause that denies something the reader never thought
+   - a sentence that only announces, grades, or restates its neighbor
 4. Return only the result of the second edit.
 
 When drafting from scratch, write the draft first, then run both edits over it.

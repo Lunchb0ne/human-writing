@@ -311,6 +311,13 @@ Each rule lists an example, the evidence, and the strength of that evidence.
 - **Evidence:** Kaup and Lüdtke (2006): a negative sentence costs reading time only when the context has not already raised the denied idea. Kaup et al. (2007): readers represent the denied situation first. Clark and Chase (1972): negation slows sentence verification. The rhetorical forms themselves ("X, not Y", "It is not X. It is Y.", ", and nothing else") are documented as model habits by practitioner lists such as Wikipedia's *Signs of AI writing* (section "Negative parallelisms"), not by a reading study of model text.
 - **Strength:** Human reading experiments for the cost of negation and for the context exception; practitioner observation for how often models produce these forms.
 
+### Rule 15. Cut sentences that announce, grade, or restate instead of stating a fact
+
+- **Before:** "Retries now back off exponentially. That's the whole fix, and it's a clean one."
+- **After:** "Retries now back off exponentially."
+- **Evidence:** None of the reading studies read here tests these forms. The list of forms (self-rating words, announced takeaways, restating closers, punch lines, borrowed engineering metaphors, near-synonym padding, and the extra denial shapes in Rule 14) is adapted from the regex rule catalog of `sloplint` (Jackson, 2026, MIT license), which groups model-prose tells by the rhetorical move that each one makes.
+- **Strength:** Practitioner observation.
+
 ### Comparing these rules with the current SKILL.md
 
 **Rules that SKILL.md already has.**
@@ -352,6 +359,7 @@ Each rule lists an example, the evidence, and the strength of that evidence.
 - Friedman, N., et al. (2026). Not Too Short, Not Too Long: How LLM Response Length Shapes People's Critical Thinking in Error Detection. arXiv:2603.06878. <https://arxiv.org/abs/2603.06878>
 - Garnsey, S. M., Pearlmutter, N. J., Myers, E., and Lotocky, M. A. (1997). The Contributions of Verb Bias and Plausibility to the Comprehension of Temporarily Ambiguous Sentences. *Journal of Memory and Language* 37(1). <https://doi.org/10.1006/jmla.1997.2512> (abstract only)
 - Guo, Y., et al. (2025). Are LLM-generated plain language summaries truly understandable? A large-scale crowdsourced evaluation. arXiv:2505.10409. <https://arxiv.org/abs/2505.10409>
+- Jackson, B. (2026). sloplint: a linter for model-prose tells. MIT license. <https://github.com/benjaminjackson/sloplint> (README rule catalog read)
 - Kaup, B., and Lüdtke, J. (2006). Context Effects when Reading Negative and Affirmative Sentences. *Proceedings of the Annual Meeting of the Cognitive Science Society* 28. <https://escholarship.org/uc/item/3cz073k1>
 - Kaup, B., Yaxley, R. H., Madden, C. J., Zwaan, R. A., and Lüdtke, J. (2007). Experiential simulations of negated text information. *Quarterly Journal of Experimental Psychology* 60(7). <https://doi.org/10.1080/17470210600823512> (abstract only)
 - Li, Y., and Xu, Y. (2026). Uniform Information Density-Based Preference Optimization. arXiv:2610.14578. <https://arxiv.org/abs/2610.14578>
